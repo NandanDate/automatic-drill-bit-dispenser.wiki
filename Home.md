@@ -12,4 +12,4 @@ Names of the students
 |Nandan|badminton|1844|hubli|
 |vishesh|coding|1832|jamshedpur|
 
-![robot](https://en.wikipedia.org/wiki/File:Shadow_Hand_Bulb_large.jpg)
+![robot](https://acim.nidec.com/motors/motion-control/-/media/motioncontrol/images/industries/robotics/robotics-collage-final.ashx)
